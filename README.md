@@ -24,7 +24,7 @@ I build full-stack web apps with **React** and **Node.js**, from payment workflo
 <!-- Primary Action Bar -->
 <a href="https://aryansrivastava.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-aryansrivastava.pages.dev-D9381E?style=for-the-badge" alt="Portfolio" /></a>
 <a href="https://aryansrivastava07.github.io/Portfolio/resume/Full%20stack%20Resume%20new.pdf"><img src="https://img.shields.io/badge/Resume-PDF-141413?style=for-the-badge" alt="Resume" /></a>
-<a href="https://www.linkedin.com/in/aryan-srivastava-4a9l6259"><img src="https://img.shields.io/badge/LinkedIn-Connect-141413?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/aryan-srivastava-4a1916259/"><img src="https://img.shields.io/badge/LinkedIn-Connect-141413?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:sriaryans99@gmail.com"><img src="https://img.shields.io/badge/Email-sriaryans99%40gmail.com-141413?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://komarev.com/ghpvc/?username=Aryansrivastava07&label=Views&color=141413&style=for-the-badge" alt="Profile Views" />
 
