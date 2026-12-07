@@ -6,14 +6,9 @@
 
 <div align="center">
 
-<!-- Adaptive Editorial Header Banner -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:111110,100:181816&height=170&section=header&text=Aryan%20Srivastava&fontColor=F2F0EA&fontSize=44&fontAlignY=42&desc=Full-Stack%20%26%20AI%20Engineer%20%C2%B7%20Noida%2C%20India%20%C2%B7%20B.Tech%20CS%20%2726&descColor=EB5438&descSize=16&descAlignY=66" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:F7F6F2,100:EFEDE6&height=170&section=header&text=Aryan%20Srivastava&fontColor=141413&fontSize=44&fontAlignY=42&desc=Full-Stack%20%26%20AI%20Engineer%20%C2%B7%20Noida%2C%20India%20%C2%B7%20B.Tech%20CS%20%2726&descColor=D9381E&descSize=16&descAlignY=66" />
-  <img alt="Aryan Srivastava — Full-Stack & AI Engineer" src="https://capsule-render.vercel.app/api?type=rect&color=0:111110,100:181816&height=170&section=header&text=Aryan%20Srivastava&fontColor=F2F0EA&fontSize=44&fontAlignY=42&desc=Full-Stack%20%26%20AI%20Engineer%20%C2%B7%20Noida%2C%20India%20%C2%B7%20B.Tech%20CS%20%2726&descColor=EB5438&descSize=16&descAlignY=66" width="100%" />
-</picture>
+# Aryan Srivastava
 
-<br/>
+**Full-Stack & AI Developer · Noida, India · B.Tech Computer Science '26**
 
 <!-- Animated Monospace Positioning Subhead -->
 <picture>
@@ -21,8 +16,6 @@
   <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=1100&color=D9381E&center=true&vCenter=true&width=700&lines=Building+React+%26+Node.js+apps%2C+AI+tools+%26+Chrome+extensions;Full-Stack+Developer+Intern+%40+Cloud+Analogy+%C2%B7+Previously+AventIQ;Adobe+Hackathon+2nd+Runner-Up+%C2%B7+SAP+Top+10+%C2%B7+GDSC+Top+20;300%2B+LeetCode+Solved+%C2%B7+1703+Peak+Rating" />
   <img alt="Typing Animation" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=1100&color=EB5438&center=true&vCenter=true&width=700&lines=Building+React+%26+Node.js+apps%2C+AI+tools+%26+Chrome+extensions;Full-Stack+Developer+Intern+%40+Cloud+Analogy+%C2%B7+Previously+AventIQ;Adobe+Hackathon+2nd+Runner-Up+%C2%B7+SAP+Top+10+%C2%B7+GDSC+Top+20;300%2B+LeetCode+Solved+%C2%B7+1703+Peak+Rating" />
 </picture>
-
-<br/>
 
 I build full-stack web apps with **React** and **Node.js**, from payment workflows to AI tools that turn everyday questions into database queries.
 
@@ -68,40 +61,6 @@ I build full-stack web apps with **React** and **Node.js**, from payment workflo
 </td>
 </tr>
 </table>
-
----
-
-### How My Systems Are Built
-
-```mermaid
-flowchart LR
-  subgraph Clients["01 · Clients & Extensions"]
-    C1["Next.js / React Apps"]
-    C2["Chrome MV3 Extensions"]
-  end
-
-  subgraph Gateways["02 · APIs & Edge Gateways"]
-    G1["NestJS / Express REST + WS"]
-    G2["FastAPI Async Workers"]
-    G3["Cloudflare Edge Proxy"]
-  end
-
-  subgraph AI["03 · AI & Search"]
-    A1["Gemini · GROQ · OpenAI"]
-    A2["FAISS · ChromaDB · Hybrid Search"]
-  end
-
-  subgraph Data["04 · Storage & Realtime"]
-    D1["PostgreSQL (Prisma) · SQLite"]
-    D2["MongoDB · Firestore · Redis"]
-  end
-
-  C1 --> G1 & G2
-  C2 --> G1 & G3
-  G1 --> A1 & D1 & D2
-  G2 --> A1 & A2 & D1
-  G3 --> A1 & D2
-```
 
 ---
 
@@ -274,23 +233,55 @@ Low-latency messaging app with Firestore persistence, silent-refresh httpOnly JW
 
 ### Tools & Technologies
 
-<div align="center">
+<table>
+<tr>
+<td width="33%" valign="top">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,nodejs,express,fastapi,prisma,postgres,mongodb,redis,docker,python,cloudflare,firebase,git&theme=dark&perline=9" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,nodejs,express,fastapi,prisma,postgres,mongodb,redis,docker,python,cloudflare,firebase,git&theme=light&perline=9" />
-  <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,nodejs,express,fastapi,prisma,postgres,mongodb,redis,docker,python,cloudflare,firebase,git&theme=dark&perline=9" />
-</picture>
+**Frontend & Extensions**
 
-</div>
+![React](https://img.shields.io/badge/React.js-141413?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-141413?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-141413?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-141413?style=flat-square&logo=javascript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-141413?style=flat-square&logo=tailwindcss&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux_/_AsyncThunk-141413?style=flat-square&logo=redux&logoColor=white)
+![Chrome MV3](https://img.shields.io/badge/Chrome_Extensions_(MV3)-141413?style=flat-square&logo=googlechrome&logoColor=white)
 
-<br/>
+</td>
+<td width="34%" valign="top">
 
-| Layer | Technologies |
-| :--- | :--- |
-| **Frontend & Extensions** | `React.js` · `Next.js` · `TypeScript` · `JavaScript (ES6+)` · `Tailwind CSS` · `Redux / AsyncThunk` · `Chrome Extensions (MV3)` |
-| **Backend & Databases** | `Node.js` · `Express.js` · `FastAPI` · `Prisma ORM` · `PostgreSQL` · `MySQL` · `MongoDB` · `Redis` · `Docker` · `Cloudflare Workers` · `WebSockets` |
-| **AI & Search** | `Python` · `LLMs & RAG` · `FAISS` · `ChromaDB` · `SentenceTransformers` · `LangChain` · `Gemini` · `GROQ` · `OpenAI` |
+**Backend & Databases**
+
+![Node.js](https://img.shields.io/badge/Node.js-141413?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-141413?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-141413?style=flat-square&logo=fastapi&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma_ORM-141413?style=flat-square&logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-141413?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-141413?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-141413?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-141413?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-141413?style=flat-square&logo=docker&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-141413?style=flat-square&logo=cloudflareworkers&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-141413?style=flat-square&logo=socketdotio&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-141413?style=flat-square&logo=firebase&logoColor=white)
+
+</td>
+<td width="33%" valign="top">
+
+**AI & Search**
+
+![Python](https://img.shields.io/badge/Python-141413?style=flat-square&logo=python&logoColor=white)
+![LLMs & RAG](https://img.shields.io/badge/LLMs_&_RAG_Pipelines-D9381E?style=flat-square)
+![Gemini](https://img.shields.io/badge/Google_Gemini-141413?style=flat-square&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_&_GROQ-141413?style=flat-square)
+![FAISS](https://img.shields.io/badge/FAISS_Vector_Search-141413?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-141413?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-141413?style=flat-square&logo=langchain&logoColor=white)
+![SentenceTransformers](https://img.shields.io/badge/SentenceTransformers-141413?style=flat-square)
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -328,11 +319,5 @@ Low-latency messaging app with Firestore persistence, silent-refresh httpOnly JW
 <div align="center">
 
 **[aryansrivastava.pages.dev](https://aryansrivastava.pages.dev/)** · **[sriaryans99@gmail.com](mailto:sriaryans99@gmail.com)** · **+91 9616505987**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:111110,100:181816&height=90&section=footer" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F7F6F2,100:EFEDE6&height=90&section=footer" />
-  <img alt="Footer Wave" src="https://capsule-render.vercel.app/api?type=waving&color=0:111110,100:181816&height=90&section=footer" width="100%" />
-</picture>
 
 </div>
